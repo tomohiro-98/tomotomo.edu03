@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="ja">
+ <link rel="stylesheet" href="style.css">
+<head>
+ 
+</head>
+ 
+<body>
+<a href="../ジプリ/index.html" id="TOP">←TOP</a><br><br>
+ 
+ 
+<div class="INFO">
+  <li><a href="#">お知らせ</a></li>
+</div>
+<div class="scBox">
+  <p>new★9月25日の国語は保護メガネが必要です。</p>
+  <p>new★9月35日の数学は数字ブロックと計算カードが必要です。</p>
+  <p>new★緊急9月89日は休校になります。</p>
+</div>
+<!-- 管理者用 お知らせ編集エリア（閲覧者には非表示になる） -->
+<div id="adminAnnouncementArea" style="display:none; margin-top:8px;">
+  <textarea id="announcementInput" rows="4" cols="60"
+            placeholder="1行につき1つのお知らせを入力してください"></textarea><br>
+  <button id="announcementSave">この学年のお知らせを保存</button>
+</div>
+ 
+<label>学年：</label>
+<select id="grade">
+  <option value="first">1年</option>
+  <option value="second" selected>2年</option>
+  <option value="third">3年</option>
+</select>
+ 
+<label>クラス：</label>
+<select id="class">
+  <option value="classA">A組</option>
+  <option value="classB" selected>B組</option>
+  <option value="classC">C組</option>
+  <option value="classD">D組</option>
+</select>
+ 
+ 
+ 
+<table  border="1">
+  <tr>
+    <th>月/限</th>
+    <th>月曜日<br>～日</th>
+    <th>火曜日<br>～日</th>
+    <th>水曜日<br>～日</th>
+    <th>木曜日<br>～日</th>
+    <th>金曜日<br>～日</th>
+  </tr>
+   <tr>
+    <th>1限</th>
+    <th id="月1" class="time">教科</th>
+    <th id="火1" class="time">教科</th>
+    <th id="水1" class="time">教科</th>
+    <th id="木1" class="time">教科</th>
+    <th id="金1" class="time">教科</th>
+  </tr>
+     <tr>
+    <th>2限</th>
+    <th id="月2" class="time">教科</th>
+    <th id="火2" class="time">教科</th>
+    <th id="水2" class="time">教科</th>
+    <th id="木2" class="time">教科</th>
+    <th id="金2" class="time">教科</th>
+  </tr>
+     <tr>
+    <th>3限</th>
+    <th  id="月3" class="time">教科</th>
+    <th  id="火3" class="time">教科</th>
+    <th  id="水3" class="time">教科</th>
+    <th  id="木3" class="time">教科</th>
+    <th  id="金3" class="time">教科</th>
+  </tr>
+     <tr>
+    <th>4限</th>
+    <th id="月4" class="time">教科</th>
+    <th id="火4" class="time">教科</th>
+    <th id="水4" class="time">教科</th>
+    <th id="木4" class="time">教科</th>
+    <th id="金4" class="time">教科</th>
+   
+  </tr>
+     <tr>
+    <th>5限</th>
+    <th id="月5" class="time">教科</th>
+    <th id="火5" class="time">教科</th>
+    <th id="水5" class="time">教科</th>
+    <th id="木5" class="time">教科</th>
+    <th id="金5" class="time">教科</th>
+  </tr>
+      <tr>
+    <th>6限</th>
+    <th id="月6" class="time">教科</th>
+    <th id="火6" class="time">教科</th>
+    <th id="水6" class="time">教科</th>
+    <th id="木6" class="time">教科</th>
+    <th id="金6" class="time">教科</th>
+  </tr>
+   <tr>
+    <th>7限</th>
+    <th id="月7" class="time">教科</th>
+    <th id="火7" class="time">教科</th>
+    <th id="水7" class="time">教科</th>
+    <th id="木7" class="time">教科</th>
+    <th id="金7" class="time">教科</th>
+  </tr>
+   <tr>
+    <th>8限</th>
+    <th id="月8" class="time">教科</th>
+    <th id="火8" class="time">教科</th>
+    <th id="水8" class="time">教科</th>
+    <th id="木8" class="time">教科</th>
+    <th id="金8" class="time">教科</th>
+  </tr>
+ 
+ 
+ 
+ 
+ 
+    <!--JavaScript と連動させる  -->
+    <script src="script.js"></script>
+</body>
+ 
+</html>
